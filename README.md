@@ -52,4 +52,6 @@ npm start
 
 The QR contains an order number plus a random token only; it does not contain sensitive student information.
 
+
+
 Copyright © 2026. All rights reserved.
